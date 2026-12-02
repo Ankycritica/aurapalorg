@@ -972,6 +972,89 @@ Read your current About section and ask three questions. Do the first two lines 
 If you want a second opinion, AuraPal's LinkedIn roaster is free: paste your headline, About section and experience, and it scores the profile, critiques the About section and suggests a rewrite. You never connect your LinkedIn account. Treat the rewrite as a draft and keep only the parts that are true to you.
 `,
   },
+  {
+    slug: "how-long-should-a-resume-be",
+    title: "How long should a resume be in 2026?",
+    teaser:
+      "One page or two? It depends on your experience and where you apply. A practical rule, the exceptions, and how to cut a resume without losing evidence.",
+    date: "2026-12-02",
+    seoTitle: "How Long Should a Resume Be in 2026? One or Two Pages",
+    readingMinutes: 6,
+    tool: { label: "Roast my resume", to: "/resume-roast" },
+    body: `
+"Keep it to one page" is the most repeated piece of resume advice there is, and it is only half right. Length is not a rule you pass or fail. It is a consequence of a better question: **how much relevant evidence do you have, and how quickly can a reader find it?**
+
+Here is a practical way to decide, and how to cut when you are over.
+
+## The short answer
+
+- **Students, recent graduates and anyone with under about five years of experience:** one page. You rarely have enough relevant material to fill two without padding, and padding is what makes a resume feel long.
+- **Mid-career and senior professionals:** two pages is normal and expected. If every line on page two is doing work, nobody will hold it against you.
+- **Academic, research, medical and some government roles:** these often ask for a CV rather than a resume. A CV lists publications, grants, teaching and presentations, and can run several pages. Follow what the posting asks for.
+- **Three pages or more for a standard industry job:** almost always too long. It usually means old roles, duplicated bullets or a skills list that has grown unchecked.
+
+Notice that none of these is about a page count for its own sake. They are about density. A tight two-page resume beats a cramped one-page resume in tiny type every time.
+
+## Why length matters at all
+
+Two different readers see your resume, and length affects them differently.
+
+**The applicant tracking system** does not care how many pages you have. It parses the text into fields and stores it. A second page does not hurt you there. What hurts you is a layout the parser cannot read, which is a formatting problem, not a length problem.
+
+**The recruiter or hiring manager** does care, indirectly. They skim the top of page one first and decide from there whether to keep reading. If your strongest evidence is on page two, it may never be seen. So the real rule is: **the first half of page one must carry your best material**, whatever the total length.
+
+## Regional differences
+
+Conventions vary by country, so check what is normal where you are applying.
+
+- In the **US and Canada**, one page for early career and two for experienced candidates is the common expectation. Photos, date of birth and marital status are left off.
+- In the **UK and Ireland**, the document is usually called a CV even for industry jobs, and two pages is a very common standard.
+- In parts of **continental Europe**, two pages is typical, and some countries still expect a photo or a fuller personal details section.
+- In **India**, two pages is widely accepted for experienced candidates, while freshers are usually advised to keep to one.
+
+When in doubt, look at the job posting and the company's own careers pages. If they say "one-page resume", that settles it.
+
+## How to cut a resume that is too long
+
+Most long resumes are not long because the person has too much experience. They are long because nothing has been removed in years. Work through these in order.
+
+1. **Trim old roles.** Jobs from more than about ten to fifteen years ago rarely need more than a line each: title, company, dates. Keep detail only if the old role is directly relevant to the job you want now.
+2. **Cut duplicate bullets.** If three jobs each have a bullet about "managing stakeholders", keep the strongest and delete the other two.
+3. **Remove duties, keep results.** "Responsible for weekly reporting" can go. "Rebuilt the weekly report so it took one hour instead of a day" stays. If you are unsure which is which, our guide to resume bullet points walks through the difference.
+4. **Shrink the skills section.** List the skills the posting asks for and that you can back up. Delete generic entries like "Microsoft Office" or "communication" unless the role specifically asks for them.
+5. **Drop the objective statement.** Replace it with a two or three line summary, or nothing. The summary should say what you do and for whom, not what you hope to get.
+6. **Remove "References available on request".** It is assumed.
+
+Only after all of that should you touch formatting. Shrinking the font below about 10 point or squeezing the margins to fit is a false economy: the page gets harder to read, which defeats the purpose of making it shorter.
+
+## What should never be cut
+
+Some things earn their space even when you are tight on room.
+
+- **Your most recent role, in full.** This is the first thing a reader checks.
+- **Numbers you can explain.** A measured result is the most persuasive line on a resume. Keep it, as long as it is real and you can talk about it in an interview.
+- **Keywords from the posting.** If the job asks for a specific tool or certification and you have it, it needs to appear in the text, not just in your head.
+- **Contact details in the body of the page.** Some parsers ignore headers and footers, so keep your email and phone in the main text.
+
+## What if you are short?
+
+If you are early in your career and struggle to fill one page, do not stretch with filler. Add the things that genuinely count as evidence: projects, internships, volunteer work with real responsibility, relevant coursework, and anything you built or shipped. A half-page of real evidence is better than a full page of adjectives. Our guide to writing a resume with no direct experience covers this in more detail.
+
+## A quick self-test
+
+Print your resume, or open it at full size, and give yourself ten seconds. Then look away and answer three questions:
+
+1. What job does this person do?
+2. What is the most impressive thing they have done?
+3. Does that match the job I am applying for?
+
+If you cannot answer all three from the top half of page one, the problem is order, not length. Move your strongest material up before you start deleting.
+
+## Get a second opinion
+
+It is hard to judge your own resume, because you know what every line means. AuraPal's resume roast is free and needs no sign-up for your first try: paste your resume and it scores formatting, bullet impact, keywords and quantified results out of 100, and flags the sections that are weakest. Use it to find what to cut, then decide for yourself what stays.
+`,
+  },
 ];
 
 /** The <title> for a post page, kept within 60 characters where possible. */
