@@ -142,3 +142,18 @@ Shipped:
 - marketing/2026-11-25.md (05ced41), deploy dpl_EKwqafKmqw54Kxza9umsNQEhnwDz READY, post live with og:image and BreadcrumbList.
 
 Needs Ankit: traffic dipped back (6 page views, 0 guest roasts) — the drafts from the last weeks only help once posted. No Saturday health task exists; recreate it if you want the twice-weekly checks. Still open: resume-builder "inferred metrics" prompt fix, Google Search Console, leaked password protection.
+
+## 2026-12-02 — weekly run
+
+Metrics (7d to Dec 2): 48 users (+3 vs 45 on Nov 25) · 3 signups (Nov 25: 3) · 0 generations (last 2026-09-19) · 0 users generating · 10 page views (Nov 25: 6) · 0 guest_roast events (Nov 25: 0; 1 all-time).
+
+Health: prod READY on main HEAD (9210ac2) before this run. /, /blog, /resume-roast, /salary-checker-free fetched live via the Vercel fetch tool: one H1, own title + canonical, no stale pricing or error text. No Vercel runtime errors in 7d; no edge-function log entries in 24h (first log query hit a transient backend error; retry returned 0 rows). Advisors unchanged (leaked password protection off; 6 SECURITY DEFINER WARNs, verified safe Oct 26). Smoke test: 28 routes, one H1, no page errors.
+
+Shipped:
+- Post: /blog/how-long-should-a-resume-be + OG card (b701543). Links to /resume-roast (no sign-up).
+- Improvement: landing page /resume-summary-generator → /resume-builder, prerendered with FAQ JSON-LD, OG card, footer + SEO-links entry; posts whose tool is the resume builder now show it as their related landing instead of /ats-resume-checker (0036c66). Prerendered pages are static files, so no vercel.json rewrite needed.
+- marketing/2026-12-02.md (5de32e1), deploy dpl_B4TGKG84zmpvVnH2zi4ixUAyftg8 READY, post and landing page live with og:image.
+
+Noticed: the new page's FAQ tells users to check every number, because the builder prompt still asks Gemini to infer metrics.
+
+Needs Ankit: post the drafts (traffic is ~10 views/week, guest roast unused 2 weeks running); OK the resume-builder "inferred metrics" prompt fix; Google Search Console; leaked password protection; recreate the Saturday health task if wanted.
