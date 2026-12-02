@@ -114,7 +114,7 @@ function renderBody(body: string) {
 /** Public landing page that matches each in-app tool (all prerendered). */
 const LANDING_FOR_TOOL: Record<string, { to: string; title: string; blurb: string }> = {
   "/resume-roast": { to: "/ats-resume-checker", title: "Free ATS resume checker", blurb: "Find formatting that breaks parsers, missing keywords and weak bullets." },
-  "/resume-builder": { to: "/ats-resume-checker", title: "Free ATS resume checker", blurb: "Find formatting that breaks parsers, missing keywords and weak bullets." },
+  "/resume-builder": { to: "/resume-summary-generator", title: "Free resume summary generator", blurb: "A 3–4 sentence summary tailored to your target role, inside a full resume." },
   "/linkedin-roaster": { to: "/linkedin-profile-review", title: "LinkedIn profile review", blurb: "Headline, About and experience scored out of 100, with specific rewrites." },
   "/salary-check": { to: "/salary-checker-free", title: "Free salary checker", blurb: "Compare your pay to live advertised ranges for your role and location." },
   "/cover-letter": { to: "/free-cover-letter-generator", title: "Free cover letter generator", blurb: "Paste the job description and your background for a specific first draft." },

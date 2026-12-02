@@ -134,6 +134,18 @@ const routes = [
     ])],
   },
   {
+    path: "/resume-summary-generator",
+    title: "Free Resume Summary Generator — Tailored to the Job",
+    description: "Free AI resume summary generator. Enter your target role and background and get a specific 3–4 sentence summary, as part of a full ATS-friendly resume.",
+    keywords: "resume summary generator, ai resume summary generator, professional summary generator, resume summary examples, free resume summary writer",
+    h1: "Free resume summary generator",
+    copy: "Tell AuraPal the role you want and paste your experience. The resume builder writes a three to four sentence summary tailored to that role, leading with your domain and strongest evidence, as the top of a complete, editable resume. Free, no credit card.",
+    jsonLd: [org, faq([
+      ["Is the resume summary generator free?", "Yes. Every AuraPal tool is free, with no credit card and no paid plan."],
+      ["How long should a resume summary be?", "Three to four sentences, or about 50 to 80 words: what you do, your specialism, one piece of real evidence and the role you want next."],
+    ])],
+  },
+  {
     path: "/free-cover-letter-generator",
     title: "Free AI Cover Letter Generator — Tailored to Each Job",
     description: "Free AI cover letter generator. Paste the job description and your background and get a specific, non-generic cover letter in under a minute. No credit card.",

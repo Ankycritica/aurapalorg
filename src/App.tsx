@@ -41,6 +41,7 @@ import FreeCoverLetterGenerator from "@/pages/seo/FreeCoverLetterGenerator";
 import AtsResumeChecker from "@/pages/seo/AtsResumeChecker";
 import LinkedInProfileReview from "@/pages/seo/LinkedInProfileReview";
 import AiInterviewQuestions from "@/pages/seo/AiInterviewQuestions";
+import ResumeSummaryGenerator from "@/pages/seo/ResumeSummaryGenerator";
 import AuraAgent from "@/pages/AuraAgent";
 import Templates from "@/pages/Templates";
 import JobFinder from "@/pages/JobFinder";
@@ -79,6 +80,7 @@ const App = () => {
             <Route path="/free-cover-letter-generator" element={<FreeCoverLetterGenerator />} />
             <Route path="/ats-resume-checker" element={<AtsResumeChecker />} />
             <Route path="/linkedin-profile-review" element={<LinkedInProfileReview />} />
+            <Route path="/resume-summary-generator" element={<ResumeSummaryGenerator />} />
             <Route path="/ai-interview-questions" element={<AiInterviewQuestions />} />
 
             {/* Public app-layout routes — visitors can preview the tool UI; running it gates on auth */}

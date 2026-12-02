@@ -37,6 +37,7 @@ export function Footer() {
             <ul className="space-y-2 text-sm text-muted-foreground">
               <li><Link to="/ats-resume-checker" className="hover:text-foreground transition-colors">ATS Resume Checker</Link></li>
               <li><Link to="/ai-resume-roast" className="hover:text-foreground transition-colors">AI Resume Roast</Link></li>
+              <li><Link to="/resume-summary-generator" className="hover:text-foreground transition-colors">Resume Summary Generator</Link></li>
               <li><Link to="/free-cover-letter-generator" className="hover:text-foreground transition-colors">Cover Letter Generator</Link></li>
               <li><Link to="/linkedin-profile-review" className="hover:text-foreground transition-colors">LinkedIn Profile Review</Link></li>
               <li><Link to="/ai-interview-questions" className="hover:text-foreground transition-colors">Interview Questions</Link></li>

@@ -6,6 +6,7 @@ import { useEffect } from "react";
 
 export const SEO_LINKS = [
   { to: "/ats-resume-checker", label: "ATS resume checker" },
+  { to: "/resume-summary-generator", label: "Resume summary generator" },
   { to: "/ai-resume-roast", label: "AI resume roast" },
   { to: "/free-cover-letter-generator", label: "Cover letter generator" },
   { to: "/linkedin-profile-review", label: "LinkedIn profile review" },
