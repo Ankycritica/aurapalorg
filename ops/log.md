@@ -157,3 +157,18 @@ Shipped:
 Noticed: the new page's FAQ tells users to check every number, because the builder prompt still asks Gemini to infer metrics.
 
 Needs Ankit: post the drafts (traffic is ~10 views/week, guest roast unused 2 weeks running); OK the resume-builder "inferred metrics" prompt fix; Google Search Console; leaked password protection; recreate the Saturday health task if wanted.
+
+## 2026-12-09 — weekly run
+
+Metrics (7d to Dec 9): 48 users (+0 vs 48 on Dec 2) · 0 signups (Dec 2: 3; first zero week since logging began) · 0 generations (last 2026-09-19) · 0 users generating · 0 page views (Dec 2: 10; last page_view 2026-11-30) · 0 guest_roast events (Dec 2: 0; 1 all-time).
+
+Measurement note: the `page_view` event is only fired by the signed-in Dashboard and Aura Agent pages (useAnalytics in Dashboard.tsx, AuraAgent.tsx), so it counts signed-in visits, not public traffic. Public traffic is not measured anywhere: the Vercel Web Analytics API returns "Web Analytics not found" for the project, so it is not enabled. Earlier "page views" figures in this log are signed-in dashboard visits.
+
+Health: prod READY on main HEAD (8e44598) before this run. /, /blog, /resume-summary-generator, /linkedin-profile-review fetched live via the Vercel fetch tool: one H1, own title + canonical, no stale pricing or error text. No Vercel runtime errors in 7d; no edge-function 5xx in 24h. Advisors unchanged (leaked password protection off; 6 SECURITY DEFINER WARNs, verified safe Oct 26). Smoke test: 28 routes, one H1, no page errors.
+
+Shipped:
+- Post: /blog/explain-gap-in-resume + OG card (258f976). Links to /resume-roast (no sign-up).
+- Improvement: landing page /linkedin-headline-generator → /linkedin-roaster, prerendered with FAQ JSON-LD, OG card, footer + SEO-links entry (055cace). Copy matches what the roaster actually returns (headline rating, critique, one rewrite) and says it needs About + experience too.
+- marketing/2026-12-09.md (3736310), deploy dpl_9SrcvQFKFEXMGB5RLVHumgfAj1wt READY, post and landing page live with og:image.
+
+Needs Ankit: turn on Vercel Web Analytics (Project → Analytics → Enable; free on Hobby) so public traffic is measured at all. Zero signups and zero signed-in visits this week; post the drafts. Still open: resume-builder "inferred metrics" prompt fix, Google Search Console, leaked password protection, Saturday health task.
