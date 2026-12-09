@@ -40,6 +40,7 @@ export function Footer() {
               <li><Link to="/resume-summary-generator" className="hover:text-foreground transition-colors">Resume Summary Generator</Link></li>
               <li><Link to="/free-cover-letter-generator" className="hover:text-foreground transition-colors">Cover Letter Generator</Link></li>
               <li><Link to="/linkedin-profile-review" className="hover:text-foreground transition-colors">LinkedIn Profile Review</Link></li>
+              <li><Link to="/linkedin-headline-generator" className="hover:text-foreground transition-colors">LinkedIn Headline Generator</Link></li>
               <li><Link to="/ai-interview-questions" className="hover:text-foreground transition-colors">Interview Questions</Link></li>
               <li><Link to="/salary-checker-free" className="hover:text-foreground transition-colors">Salary Checker</Link></li>
             </ul>

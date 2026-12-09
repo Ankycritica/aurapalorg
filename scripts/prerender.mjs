@@ -146,6 +146,18 @@ const routes = [
     ])],
   },
   {
+    path: "/linkedin-headline-generator",
+    title: "Free LinkedIn Headline Generator — AI Rewrite | AuraPal",
+    description: "Free AI LinkedIn headline generator. Paste your profile and get your headline rated, a short critique and a rewrite built around your target role.",
+    keywords: "linkedin headline generator, ai linkedin headline generator, linkedin headline examples, linkedin headline ideas, free linkedin headline writer",
+    h1: "Free LinkedIn headline generator",
+    copy: "Paste your current LinkedIn headline, About section and experience. AuraPal rates your headline, explains what is holding it back and writes a rewrite based on your actual experience, alongside a review of the rest of your profile. You never connect your LinkedIn account. Free, no credit card.",
+    jsonLd: [org, faq([
+      ["Is the LinkedIn headline generator free?", "Yes. Every AuraPal tool is free, with no credit card and no paid plan."],
+      ["Do I need to connect my LinkedIn account?", "No. You paste the text. AuraPal never logs into or posts to LinkedIn."],
+    ])],
+  },
+  {
     path: "/free-cover-letter-generator",
     title: "Free AI Cover Letter Generator — Tailored to Each Job",
     description: "Free AI cover letter generator. Paste the job description and your background and get a specific, non-generic cover letter in under a minute. No credit card.",

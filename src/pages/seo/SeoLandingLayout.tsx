@@ -10,6 +10,7 @@ export const SEO_LINKS = [
   { to: "/ai-resume-roast", label: "AI resume roast" },
   { to: "/free-cover-letter-generator", label: "Cover letter generator" },
   { to: "/linkedin-profile-review", label: "LinkedIn profile review" },
+  { to: "/linkedin-headline-generator", label: "LinkedIn headline generator" },
   { to: "/ai-interview-questions", label: "Interview questions" },
   { to: "/salary-checker-free", label: "Salary checker" },
   { to: "/startup-idea-validator", label: "Startup idea validator" },
