@@ -1055,6 +1055,108 @@ If you cannot answer all three from the top half of page one, the problem is ord
 It is hard to judge your own resume, because you know what every line means. AuraPal's resume roast is free and needs no sign-up for your first try: paste your resume and it scores formatting, bullet impact, keywords and quantified results out of 100, and flags the sections that are weakest. Use it to find what to cut, then decide for yourself what stays.
 `,
   },
+  {
+    slug: "explain-gap-in-resume",
+    title: "How to explain a gap in your resume",
+    teaser:
+      "A gap is not a red flag. An unexplained one can be. How to show it on the page, what to say in a cover letter, and a short answer for the interview.",
+    date: "2026-12-09",
+    seoTitle: "How to Explain a Gap in Your Resume (With Examples)",
+    readingMinutes: 6,
+    tool: { label: "Roast my resume", to: "/resume-roast" },
+    body: `
+Almost everyone has a gap somewhere: a layoff, a caregiving year, an illness, a move, study, a startup that did not work out, or simply a long job search. Recruiters see them constantly. What makes a gap a problem is rarely the gap itself. It is **leaving the reader to guess**, because the guess is usually worse than the truth.
+
+The goal is simple: acknowledge the gap briefly, say what was true, and move the conversation back to what you can do now.
+
+## First, decide whether it is really a gap
+
+Short breaks between jobs are normal and need no explanation at all. A few weeks or a couple of months between roles is just how hiring works. If you list dates as years only, or as month and year, many short gaps disappear on their own, and that is perfectly honest as long as you never change the dates themselves.
+
+A gap is worth addressing when it is long enough that a reader will notice and wonder, or when it is your most recent period and you are currently out of work.
+
+## Show it on the resume, honestly
+
+There are three good ways to handle a gap on the page. Pick the one that fits.
+
+**1. A one-line entry in your experience section.** Give the gap a title and dates like any other entry, with one line of context. This works well for caregiving, health, travel, relocation or study.
+
+> Career break: family caregiving, Mar 2024 to Jan 2025
+
+> Career break: relocation to Germany and language study, 2023
+
+**2. A real entry, if you did real work.** Freelance projects, consulting, a business you ran, serious volunteering or a course with a portfolio at the end are experience. List them as you would a job, with what you did and what came out of it. Do not inflate them; a small freelance project described plainly is more convincing than a grand title.
+
+**3. Nothing on the resume, a line in the cover letter.** For an older gap that sits between two roles, you can leave the resume alone and mention it in one sentence elsewhere if it is likely to come up.
+
+What not to do: stretch the dates of the jobs on either side, invent a company, or call a period of unemployment "consulting" when there were no clients. Employment dates are among the easiest things to check, and a discovered fib costs far more than any gap.
+
+## How much to explain
+
+Less than you think. A reader needs to know three things:
+
+1. **Roughly what happened**, in a few words.
+2. **That it is resolved or under control**, if that is relevant.
+3. **That you are ready and current now.**
+
+You do not owe anyone medical details, family details or the story of a difficult year. "Health reasons, now fully resolved" or "Caring for a family member" is a complete answer. If someone presses for more than you want to share, it is fine to say that is the extent of it and turn back to the role.
+
+## The cover letter line
+
+If the gap is recent or long, one or two sentences in a cover letter can head off the question before it is asked. Keep it factual, then pivot.
+
+> I took most of 2024 off to care for a family member. I am now back to full time availability, and over the last few months I have refreshed my skills with a course on modern data tooling, which is part of why this role caught my eye.
+
+> After my team was cut in a company-wide layoff last spring, I used the time to finish a project management certificate and run two small freelance projects. I am looking for a permanent role where I can put that to work.
+
+Notice what both do: one clause on the reason, no apology, then something concrete and forward-looking.
+
+## What to say in the interview
+
+If it comes up, treat it like any other question with a short, prepared answer. Aim for three sentences: what happened, what you did or learned, and why you are ready now. Practise it out loud until it sounds calm rather than rehearsed.
+
+**After a layoff:**
+
+> My role was eliminated when the company restructured in March. I took a few weeks to decide what I wanted next, and I have been applying selectively to roles like this one. In the meantime I have kept my skills current with a couple of short projects I am happy to walk you through.
+
+**After caregiving:**
+
+> I stepped away for about a year to look after a parent. That situation is now stable and I am fully available. Coming back, I have been catching up on what changed in the field, and I am keen to get back to work I enjoy.
+
+**After a health break:**
+
+> I took time off for a health matter that is now resolved. I am fully back and ready to commit to a new role, which is why I am applying now.
+
+**After a startup or a failed venture:**
+
+> I spent eighteen months trying to build a product of my own. It did not get the traction we needed, so we wound it down. I learned a lot about talking to customers and shipping quickly, and I want to bring that into a team.
+
+**After a long job search:**
+
+> The search has taken longer than I expected in this market. I have used the time to be more deliberate about the roles I apply for, and this one fits what I do best.
+
+Then stop talking. The most common mistake is over-explaining, which makes a non-issue sound like an issue.
+
+## Make the recent period count
+
+The strongest thing you can do for a gap is to put something current next to it. It does not have to be big:
+
+- A short course or certification relevant to the role, ideally with something you built at the end.
+- A small project you can show: a portfolio piece, a spreadsheet model, an analysis, a piece of writing.
+- Freelance or volunteer work with a specific outcome.
+- Staying active in your field: a meetup, an open-source contribution, a professional group.
+
+These give an interviewer something to ask about other than the gap itself.
+
+## If the gap is long
+
+For gaps of several years, such as raising children or a long illness, it is worth adjusting the format a little. Lead with a short summary that says what you do and what you want next. Put your skills and most relevant experience near the top, even if that experience is older. Consider returnship programmes, which some employers run specifically for people coming back after a long break. And expect that the first role back may be a step sideways; that is common and temporary.
+
+## Check how it reads
+
+Before you send it, read your resume as a stranger would. Is the gap explained in a line, or does it just sit there? Is the most recent thing on the page something you are proud of? AuraPal's resume roast is free and needs no sign-up for your first try: paste your resume and it scores formatting, bullet impact, keywords and quantified results out of 100, and points out the weakest sections. Use it as a second pair of eyes, then decide for yourself what to change.
+`,
+  },
 ];
 
 /** The <title> for a post page, kept within 60 characters where possible. */
