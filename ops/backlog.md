@@ -12,7 +12,7 @@
 - [x] what to put in LinkedIn About section (examples) — /blog/linkedin-about-section-examples
 - [x] how long should a resume be in 2026 — /blog/how-long-should-a-resume-be
 - [x] how to explain a gap in your resume — /blog/explain-gap-in-resume
-- [ ] questions to ask at the end of an interview
+- [x] questions to ask at the end of an interview — /blog/questions-to-ask-at-end-of-interview
 - [ ] how to follow up after an interview (email templates)
 - [ ] skills to put on a resume (by role)
 - [ ] how to validate a startup idea before building
@@ -27,12 +27,13 @@
 - [x] Breadcrumb JSON-LD on every prerendered page except home, in `scripts/prerender.mjs` (2026-11-25)
 - [x] Landing page `/resume-summary-generator` → /resume-builder, prerendered, in footer + SEO links; resume-builder posts now link it as their related landing (2026-12-02)
 - [x] Landing page `/linkedin-headline-generator` → /linkedin-roaster, prerendered, in footer + SEO links (2026-12-09)
-- [ ] Align /blog client-side title with the prerendered one ("Career Guides, Resume and Salary Research")
+- [x] /blog client-side title + description now match the prerendered ones (2026-12-16)
 - [ ] Lighthouse pass on `/`: fix any accessibility issues (contrast, alt text, button labels)
 - [ ] Track public page views: once Ankit enables Vercel Web Analytics, check `/_vercel/insights` loads and switch the weekly page-view metric to Vercel's count (Supabase `page_view` only covers signed-in pages)
 
 ## Needs Ankit (agent must not do these)
 
+- [ ] **Still unmeasured, still flat (Dec 16):** Vercel Web Analytics is still not enabled (API: "Web Analytics not found"), so public traffic is unknown. Signed-in data: 3 signups (Dec 9: 0), 9 signed-in page views (Dec 9: 0), 0 guest roasts for the 4th week running, 0 generations since Sep 19. Enabling analytics is the single most useful step: without it nobody can tell whether the 14 posts or the drafts bring anyone.
 - [ ] **Public traffic is not measured (Dec 9):** Supabase `page_view` only fires on the signed-in Dashboard/Agent pages, and Vercel Web Analytics is not enabled for the project (API: "Web Analytics not found"). Enable it in Vercel → aurapalorg → Analytics (free on Hobby). Until then there is no way to tell whether posts or drafts bring visitors. This week: 0 signups (first zero week), 0 signed-in visits, 0 guest roasts.
 - [ ] **Usage still flat (Dec 2):** 10 page views (Nov 25: 6), 0 guest roasts for the 2nd week running, 3 signups, 0 generations since Sep 19. Posting the drafts is still the only lever that has moved anything.
 - [ ] **Resume builder prompt invents metrics:** `ResumeBuilder.tsx` tells Gemini to "add inferred metrics where missing", so users can get made-up numbers on their resume. Proposed: change to "suggest where a metric would help, as [add number], never invent one". Frontend-only, but it changes tool output, so the agent is waiting for Ankit's OK (noticed 2026-11-18). More pressing now that /resume-summary-generator sends traffic to the builder; that page's FAQ tells users to check every figure.

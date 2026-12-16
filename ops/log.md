@@ -172,3 +172,16 @@ Shipped:
 - marketing/2026-12-09.md (3736310), deploy dpl_9SrcvQFKFEXMGB5RLVHumgfAj1wt READY, post and landing page live with og:image.
 
 Needs Ankit: turn on Vercel Web Analytics (Project → Analytics → Enable; free on Hobby) so public traffic is measured at all. Zero signups and zero signed-in visits this week; post the drafts. Still open: resume-builder "inferred metrics" prompt fix, Google Search Console, leaked password protection, Saturday health task.
+
+## 2026-12-16 — weekly run
+
+Metrics (7d to Dec 16): 51 users (+3 vs 48 on Dec 9) · 3 signups (Dec 9: 0) · 0 generations (last 2026-09-19) · 0 users generating · 9 signed-in page views (Dec 9: 0) · 0 guest_roast events (Dec 9: 0; 1 all-time). Public traffic still unmeasured: Vercel Web Analytics API still returns "Web Analytics not found".
+
+Health: prod READY on main HEAD (92ad6a7) before this run. /, /blog, /linkedin-headline-generator, /ats-resume-checker fetched live via the Vercel fetch tool: 200, one H1, own title + canonical, no stale pricing or error text. No Vercel runtime errors in 7d; no edge-function 5xx in 24h. Advisors unchanged (leaked password protection off; 6 SECURITY DEFINER WARNs, verified safe Oct 26). Smoke test: 29 routes, one H1, no page errors. No regressions to fix.
+
+Shipped:
+- Post: /blog/questions-to-ask-at-end-of-interview + OG card (8768cb7). Links to /interview-prep; 25 questions grouped by audience. First draft teaser had escaped double quotes, which the prerender regex (`[^"]+`) can't match, so the post would have silently missed prerendering; reworded. Keep teasers free of double quotes.
+- Improvement: /blog client-side title and description now match the prerendered ones, so the title no longer changes after hydration (b028af9).
+- marketing/2026-12-16.md (468254a), deploy dpl_4XNzeGHewnQFoGB9Sdd8FuKhApdZ READY, post live with og:image.
+
+Needs Ankit: enable Vercel Web Analytics (Project → Analytics → Enable; free on Hobby) — still the blocker for knowing whether anything works. Post the drafts. Still open: resume-builder "inferred metrics" prompt fix, Google Search Console, leaked password protection, Saturday health task.
