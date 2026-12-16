@@ -1157,6 +1157,118 @@ For gaps of several years, such as raising children or a long illness, it is wor
 Before you send it, read your resume as a stranger would. Is the gap explained in a line, or does it just sit there? Is the most recent thing on the page something you are proud of? AuraPal's resume roast is free and needs no sign-up for your first try: paste your resume and it scores formatting, bullet impact, keywords and quantified results out of 100, and points out the weakest sections. Use it as a second pair of eyes, then decide for yourself what to change.
 `,
   },
+  {
+    slug: "questions-to-ask-at-end-of-interview",
+    title: "Questions to ask at the end of an interview",
+    teaser:
+      "The last five minutes are part of the interview, not the goodbye. 25 questions worth asking, grouped by who you are talking to, and the ones to avoid.",
+    date: "2026-12-16",
+    seoTitle: "Questions to Ask at the End of an Interview (25 Examples)",
+    readingMinutes: 7,
+    tool: { label: "Prep my interview", to: "/interview-prep" },
+    body: `
+Almost every interview ends the same way: "Do you have any questions for us?" Many candidates treat it as a formality, ask about next steps, and leave. That wastes the only part of the interview you control.
+
+The last five minutes do two jobs. They show the interviewer how you think about the work, and they give you information you cannot get from a job ad. A good question does both at once.
+
+## Why "no questions" hurts you
+
+Saying you have no questions rarely sinks a strong interview on its own. But it leaves a small, avoidable impression: that you have not thought hard about the role, or that you would take any job offered. Interviewers compare candidates, and the one who asked a sharp question about the team's priorities is easier to remember.
+
+There is a second reason. You are deciding too. A team with no clear goals, a manager who cannot describe what success looks like, or a role that has turned over three times in two years are all things you would rather learn now than in month two.
+
+## How to pick your questions
+
+Prepare five or six, and expect to use two or three. Some will be answered during the conversation, and asking one that was already covered suggests you were not listening.
+
+Three rules make the difference:
+
+- **Ask open questions.** "What does a good first quarter look like?" gets an answer. "Is there a lot of collaboration?" gets "yes".
+- **Match the question to the person.** A recruiter, a future manager, a peer and a senior leader each know different things. Ask each what only they can answer.
+- **Listen to the answer and follow up.** One follow-up on something they said is worth more than three prepared questions read off a list.
+
+## Questions about the role
+
+These show you are already thinking about doing the job.
+
+1. What would you want me to have achieved in the first 90 days?
+2. What does a great performance in this role look like a year from now?
+3. What is the most important problem this hire needs to solve?
+4. Which parts of the job are hardest to do well?
+5. How is success measured for this role, and who decides?
+6. Why is this position open?
+
+The last one is worth asking plainly. A new role means growth; a replacement is normal too, but the answer often tells you a lot about what went wrong before.
+
+## Questions about the team
+
+These are best for your future manager or a peer.
+
+7. How is the team structured, and who would I work with most closely?
+8. How does the team decide what to work on next?
+9. What does a typical week look like for someone in this role?
+10. How do people on the team give each other feedback?
+11. What is something the team is proud of from the last six months?
+12. What would you change about how the team works, if you could?
+
+Question 12 is a good test. A manager who can name a real, specific improvement is usually honest and self-aware. One who says "nothing, it's great" has either not thought about it or is not telling you.
+
+## Questions for the hiring manager
+
+Your manager shapes your day-to-day more than any other person at the company.
+
+13. How would you describe your management style?
+14. How do you like to communicate: regular one-to-ones, written updates, ad hoc?
+15. What have people who did well on your team gone on to do?
+16. What is the biggest challenge your team faces this year?
+17. How do you support people who want to grow into a bigger role?
+
+## Questions for senior leaders
+
+With a director, VP or founder, ask about direction, not day-to-day details.
+
+18. What are the company's priorities for the next year, and how does this team fit in?
+19. What would make you say this year was a success?
+20. What is the biggest risk to the plan right now?
+21. How has the company changed in the last couple of years?
+
+## Questions about culture and how work gets done
+
+Culture is easier to see in specifics than in adjectives. Ask for examples.
+
+22. Can you tell me about a recent disagreement on the team and how it was resolved?
+23. How are decisions made when people disagree?
+24. What kind of person tends to struggle here?
+
+## The closing question
+
+25. Is there anything about my background that makes you hesitate, that I could clear up now?
+
+This one feels uncomfortable, which is why it works. It gives you a chance to answer a doubt while you are still in the room, rather than finding out from a rejection email. Ask it calmly, take the answer without arguing, and respond briefly with a specific example. If they say "no, nothing", you have lost nothing.
+
+Then ask about next steps and the timeline. That one is practical, not a substitute for the others.
+
+## Questions to avoid
+
+Some questions are fine later in the process but cost you in an early round:
+
+- **Anything you could have read on the website.** "What does the company do?" signals no preparation.
+- **Salary, leave and benefits in a first interview with a manager**, unless they raise it. These belong with the recruiter or at the offer stage.
+- **"How soon can I be promoted?"** Ask about growth instead (question 17), which gets the same information without sounding like you want to leave the role before starting it.
+- **Yes or no questions** that end the conversation.
+- **Questions that ask for reassurance**, such as "Did I do well?" Ask question 25 instead; it is the useful version.
+
+## Adapt the list to the interview type
+
+In a **screening call with a recruiter**, focus on the process, the team, why the role is open, and the salary range if it has not been shared. In a **technical or case interview**, a question about how the team approaches a problem like the one you just worked on often turns into the best conversation of the day. In a **final round**, focus on priorities, the manager relationship and anything still uncertain.
+
+## Write your list before the day
+
+Write your questions down and bring them. Looking at a notebook is fine; it shows preparation. Put the two you care about most at the top, in case time runs short.
+
+The rest of the interview needs the same preparation. AuraPal's interview prep tool is free: enter the role, the company if you like, the interview type and a short summary of your background, and it returns five likely questions with why each is asked, a framework for answering, a short example answer and common mistakes. Use it to rehearse the main part of the interview, then finish with questions of your own.
+`,
+  },
 ];
 
 /** The <title> for a post page, kept within 60 characters where possible. */
