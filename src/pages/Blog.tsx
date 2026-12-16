@@ -8,9 +8,10 @@ import "@/styles/landing-mono.css";
 
 export default function Blog() {
   useSeo({
-    title: "AuraPal Blog — Career Guides & Job Search Tactics",
+    // Keep in sync with the "/blog" entry in scripts/prerender.mjs.
+    title: "AuraPal Blog — Career Guides, Resume and Salary Research",
     description:
-      "Practical guides on ATS resumes, LinkedIn headlines and salary benchmarking. Written to be useful, not to sell you anything.",
+      "Practical guides on how applicant tracking systems really work, what makes a LinkedIn headline effective, and how to benchmark and negotiate your salary.",
     path: "/blog",
     jsonLd: {
       "@context": "https://schema.org",
